@@ -1,5 +1,7 @@
 # Bound
 
+> **Nota para el equipo y los agentes:** este repositorio solo guarda la página pública de descargas (este README). El código de Bound (web, app de escritorio y servidor) vive en **[Morrigan-Rook/scribe-app](https://github.com/Morrigan-Rook/scribe-app)**. Los cambios de producto se hacen allí; el back office está en MR OS (pestaña Bound).
+
 **Lo que se dice, queda.** Dicta en cualquier app, escribe con IA y transcribe tus reuniones, persona por persona. Gratis durante la beta.
 
 **[⬇️ Descargar para Mac y Windows](https://bound.morriganrook.com/descargar)** · **[🌐 Usar en la web](https://bound.morriganrook.com)** · **[📱 Instalar en el celular](https://bound.morriganrook.com/instalar)**
